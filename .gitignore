@@ -1,0 +1,21 @@
+<<<<<<< HEAD
+# Binaries
+bin/
+
+# Test and coverage artifacts
+*.out
+*.test
+*.prof
+
+# Runtime artifacts & local logs
+*.wal
+*.log
+
+# OS metadata
+.DS_Store
+**/.DS_Store
+=======
+bin/
+*.out
+.DS_Store
+>>>>>>> 70e8a417dccd0a34c5882613fffa10c6b2c32af2
